@@ -1,0 +1,8 @@
+numpy
+pillow
+opencv-python-headless
+scipy
+requests
+gradio
+pywebview
+pytest

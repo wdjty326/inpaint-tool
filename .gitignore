@@ -1,0 +1,14 @@
+projects/
+prompts/
+
+*.log
+
+# 환경/산출물
+.venv/
+runtime/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 로컬 경로 설정
+tools.json
